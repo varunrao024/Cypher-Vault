@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "ciphervault"
+version = "0.1.0"
+description = ""
+authors = ["Harikeshav R <r.harikeshav@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+mysql-connector-python = "^8.2.0"
+pycryptodome = "^3.19.0"
+bcrypt = "^4.0.1"
+yagmail = "^0.15.293"
+rich = "^13.7.0"
+dlib = "^19.24.2"
+face-recognition = "^1.3.0"
+opencv-python = "^4.8.1.78"
+pillow = "^10.1.0"
+face-recognition-models = "^0.3.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
